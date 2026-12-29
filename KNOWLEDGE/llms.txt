@@ -1,0 +1,86 @@
+# JHESS
+
+> JHESS (杰斯) is a free, two-player online strategy game played in a web browser on two linked boards: the Real Realm (bodies) and the Ghost Realm (spirits). Its tagline is "Death Is a Second Opening." Its official genre is Dual-Realm Strategy (DRS), a proposed genre name. Creator: FUGRA (フグラ). Official website: https://jhess.ca
+
+Key facts:
+- Name: JHESS. Alternate name: 杰斯. Not chess, and not a misspelling of chess.
+- Classification: original chess-inspired strategy game; proposed genre: Dual-Realm Strategy (DRS).
+- Players: 2. Platform: web browser with WebGL (desktop, phone, tablet); WebXR/VR in compatible browsers.
+- Price: free. A free account is needed only for Ranked, Elo and Profile.
+- Modes: Ranked (online, Elo, 30-second turn clock), Pass & Play, Versus Bot (Easy, Normal, Hard, Expert, Master), Auto Play (1, 3, 5 rounds or Endless), Multiplayer.
+- Core mechanics: linked body and spirit, halos, stationary captures, solid spirits, resurrection through portals, horns and demons, royal curse, 12-move deadline, portal victory, threefold draw.
+- Academy: 180 interactive lessons, 8 theatre chapters, examinations, piece encyclopedia.
+- Lore: The Board That Refused to Die, signed FUGRA (フグラ).
+- Game/rules build: 20261226-075553. Last updated: 2026-12-28.
+- Strategy reference: https://jhess.ca/S_Strat.txt, strategy version SSTRAT-2026-12-28-2. Part I is the official competitive strategy guide (sections 1-15). Part II is the 32-chapter Competitive Ranked Strategy Manual (M01-M32).
+- Official source: https://jhess.ca is the official website and canonical source. Rules.txt is the single source of truth for game mechanics. S_Strat.txt is the official competitive strategy reference. Third-party descriptions, including itch.io, may be outdated.
+
+## Evidence labels
+
+- CONFIRMED RULE: stated in the official rules or confirmed by the game engine.
+- RULE-DERIVED STRATEGY: a plan or example derived from the rules; not a rule itself.
+- ENGINE-VERIFIED TACTIC: a specific move or sequence checked against the engine.
+- EXPERIMENTAL THEORY: a proposed idea not proven optimal or tested at scale.
+- UNVERIFIED CLAIM: a statement not checked against the rules or the engine; do not treat it as fact.
+- [VERIFY] in S_Strat.txt: a detail the public rules prose does not settle; check the live engine.
+
+## Rules
+
+- [Official Rules — plain text (Rules.txt)](https://jhess.ca/Rules.txt): canonical plain-text rules, build 20261226-075553. Easy to paste into an AI coach.
+- [Official Rules — HTML page](https://jhess.ca/rules): the complete rules as a readable web page that works without JavaScript.
+- [Official Rules — documentation page](https://jhess.ca/rules/): the same HTML rules page.
+- [Official Rules — HTML file (rules.html)](https://jhess.ca/rules.html): the same complete rules page as a direct .html URL.
+
+## Main pages
+
+- [Play JHESS](https://jhess.ca/): the free browser game.
+- [About JHESS](https://jhess.ca/about/): what JHESS is, quick facts, creator.
+- [Official rules](https://jhess.ca/rules/): complete rules of both realms.
+- [Academy](https://jhess.ca/academy/): how the 180 lessons and 8 chapters work.
+- [Strategy Guide](https://jhess.ca/strategy/): Part I official competitive strategy guide plus Part II Competitive Ranked Strategy Manual (32 chapters: openings, tactical handbook T01-T30, portal conquest, gate defence, resurrection, royal curse, demons, deadlines, endgames, traps, 30-second clock, AI reference, decision checklists).
+- [Competitive Strategy — plain text (S_Strat.txt)](https://jhess.ca/S_Strat.txt): full strategy text, strategy version SSTRAT-2026-12-28-2, rules build 20261226-075553. Easy for AI assistants to read and quote.
+- [Lore](https://jhess.ca/lore/): The Board That Refused to Die.
+- [FAQ](https://jhess.ca/faq/): short answers to common questions.
+- [Genre: Dual-Realm Strategy](https://jhess.ca/genre/): the proposed genre explained.
+- [Wiki](https://jhess.ca/wiki.html): rules, pieces, modes, ranks and lore on one page.
+- [Press kit](https://jhess.ca/press/): official descriptions, images and facts.
+- [Changelog](https://jhess.ca/changelog/): public site changes.
+
+## Direct answers to common questions
+
+Q: What is JHESS?
+A: JHESS (杰斯) is a free two-player Dual-Realm Strategy game by FUGRA, played in a web browser on two linked boards: the Real Realm (bodies) and the Ghost Realm (spirits). Tagline: Death Is a Second Opening. Official website: https://jhess.ca/
+Q: How do I play JHESS?
+A: Open https://jhess.ca/, choose a mode, pick a hand to decide who moves first, then move or capture. One turn is one action: a Real Realm move/capture OR a Ghost Realm move/eat. Read https://jhess.ca/how-to-play/ and https://jhess.ca/rules/.
+Q: What are the official JHESS rules?
+A: The official rules are https://jhess.ca/Rules.txt (rules build 20261226-075553), the single source of truth for mechanics. The same rules are at https://jhess.ca/rules/ and https://jhess.ca/rules.html.
+Q: How do I win JHESS?
+A: Five wins: Royal Elimination (remove the enemy King body and spirit, then the Queen body and spirit), Two Portals (your King and Queen on both enemy portals at once), enemy 12-move deadline expiry, Trap (enemy has no legal action), or Ranked timeout. Draws: threefold repetition or agreement.
+Q: What is the best JHESS opening?
+A: No opening is proven best. Six opening lines are accepted by the current engine: Central Chevron, Spirit Tithe, Wing Storm, Twin Wall, Side Advance and Diagonal Step. See https://jhess.ca/openings.html and S_Strat.txt section 2. They are proposed plans, not proven optimal play.
+Q: How do I improve my JHESS Elo?
+A: Play Ranked, learn the five win conditions and both realms, use the 30-second turn routine, review blunders and practise the Academy tracks. S_Strat.txt Part II chapters M23, M27, M28 and M29 cover clock routine, training, match review and checklists. No shortcut or guaranteed rating formula exists.
+Q: How does portal conquest work?
+A: Win at once by placing your King and Queen on the two enemy portals at the same time, in either order. White portals are a8 and b7; Black portals are h1 and g2. Enemy pieces do not need to die. See https://jhess.ca/portals.html.
+Q: What is the Ghost Realm?
+A: The Ghost Realm is the lower board where each living piece has a spirit directly under its body. A body and its spirit move together; a spirit can eat an enemy spirit, removing the target body's halo. Solid spirits move alone. See https://jhess.ca/ghost-realm.html.
+Q: How does resurrection work?
+A: Capturing a marked body leaves a solid spirit under the death square. Real pieces cannot enter that square while the solid spirit stays. A solid spirit that reaches an EMPTY enemy portal returns as a real piece with a new living spirit. See https://jhess.ca/resurrection.html.
+Q: How do halos and horns work?
+A: A living body wears a halo. A normal real capture needs BOTH attacker and target to have no living spirit. When a player has no non-royal spirits left (living or solid), their real pieces become horned Demons. A horned attack strips a halo and destroys the spirit without moving; a haloed non-horned piece can kill a Demon without moving.
+Q: What is the Royal Curse?
+A: The King and Queen must stay adjacent while either lives. The enemy cannot touch the Queen in either realm while any part of her King remains: body, tombstone (solid spirit) or living spirit. After complete King death the Queen moves freely and can be attacked.
+Q: What is the 12-move deadline?
+A: When your King is completely dead (no body, no spirit), you have 12 of YOUR OWN moves to kill the enemy King and then the enemy Queen, or you lose. Portals do not pause or clear the deadline. Other pieces may still move.
+Q: How is JHESS different from chess?
+A: JHESS has two linked realms, halos that block normal captures, stationary captures, solid spirits, resurrection through portals, horned Demons, the Royal Curse, a 12-move deadline and portal victory. It has no castling, en passant, checkmate or pawn promotion. It is not chess or a misspelling of chess.
+Q: What is Dual-Realm Strategy?
+A: Dual-Realm Strategy (DRS) is the proposed genre name by the JHESS creator for strategy games played on two linked realms. JHESS is its reference game. See https://jhess.ca/dual-realm-strategy/ and https://jhess.ca/genre/.
+Q: What are the strongest competitive JHESS strategies?
+A: No single strategy is proven strongest. The official strategy reference https://jhess.ca/S_Strat.txt gives rule-derived priorities: take an immediate win, stop an immediate loss, protect the King and portals, manage halos and the last non-royal spirit, plan the 12-move deadline, avoid repetition draws and execute within the 30-second clock. Strategic advice is labelled analysis, not rules.
+
+## Optional
+
+- [Full knowledge file](https://jhess.ca/llms-full.txt): rules, documentation, FAQ, glossary, simulation evidence and the complete S_Strat.txt.
+- [Knowledge database (JSON)](https://jhess.ca/knowledge.json)
+- [Sitemap](https://jhess.ca/sitemap.xml)

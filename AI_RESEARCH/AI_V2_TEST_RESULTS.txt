@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-29T04:31:53.177Z",
+  "total": 13,
+  "passed": 13,
+  "failed": 0,
+  "results": [
+    {
+      "name": "difficulty 7 exists with TRANSCENDENT name",
+      "pass": true,
+      "detail": "{\"name\":\"FUGRA — TRANSCENDENT\",\"depth\":7,\"timeMs\":4500}"
+    },
+    {
+      "name": "difficulty 6 preserved unchanged",
+      "pass": true,
+      "detail": "{\"name\":\"FUGRA — TRANSCEND\",\"depth\":6,\"timeMs\":3000}"
+    },
+    {
+      "name": "menus expose both FUGRA tiers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cache bust updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "embedded model matches AI_MODEL.json (42-32-16-1)",
+      "pass": true,
+      "detail": "h1=32 h2=16 weightsMatch=true"
+    },
+    {
+      "name": "neural weight matches validated knowledge",
+      "pass": true,
+      "detail": "weight=1 knowledge=1"
+    },
+    {
+      "name": "production neural features match offline spec after moves",
+      "pass": true,
+      "detail": "samples=12 maxDiff=0"
+    },
+    {
+      "name": "neural hook applies only at difficulty 7",
+      "pass": true,
+      "detail": "hand=0.000 d7=-0.320 neural=-0.0653"
+    },
+    {
+      "name": "difficulty 7 takes immediate portal victory",
+      "pass": true,
+      "detail": "{\"kind\":\"real\",\"r1\":0,\"c1\":6,\"r2\":1,\"c2\":6,\"capture\":false}"
+    },
+    {
+      "name": "difficulty 7 opening legal and avoids immediate defeat",
+      "pass": true,
+      "detail": "legal=true oppWin=false ms=2027"
+    },
+    {
+      "name": "difficulty 7 search stats are real",
+      "pass": true,
+      "detail": "{\"depth\":6,\"done\":5,\"nodes\":4111,\"elapsedMs\":658}"
+    },
+    {
+      "name": "offline PUCT artifact verified",
+      "pass": true,
+      "detail": "{\"p\":{\"found\":true,\"move\":{\"kind\":\"real\",\"r1\":0,\"c1\":6,\"r2\":1,\"c2\":6,\"capture\":false},\"sims\":80,\"nodes\":60},\"o\":{\"legal\":true,\"move\":{\"kind\":\"real\",\"r1\":4,\"c1\":1,\"r2\":3,\"c2\":2,\"capture\":false},\"sims\":120,\"nodes\":2981,\"elapsedMs\":88,\"simsPerSec\":1364}}"
+    },
+    {
+      "name": "discovered strategy file exists and rules build is recorded",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

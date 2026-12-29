@@ -1,0 +1,65 @@
+:root{
+  --bg:#0b0b0d; --panel:#121216; --panel2:#18181e; --line:#2a2a33;
+  --text:#e8e4dc; --muted:#a49e92; --gold:#d4af5a; --gold2:#f0d48a;
+  --red:#c0392b; --red2:#ff7b6b; --violet:#8b6bd9;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;font-size:16px}
+a{color:var(--gold2)}
+a:hover{color:#fff}
+.wrap{max-width:940px;margin:0 auto;padding:0 22px}
+header.top{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#101015,#0b0b0d)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:var(--serif);font-size:20px;letter-spacing:.08em;color:#fff;text-decoration:none;font-weight:600;margin-right:6px}
+.brand span{color:var(--gold)}
+nav.docs{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+nav.docs a{color:var(--muted);text-decoration:none}
+nav.docs a:hover,nav.docs a[aria-current="page"]{color:var(--gold2)}
+.cta{display:inline-block;padding:10px 22px;border-radius:999px;font-weight:700;text-decoration:none;
+  background:linear-gradient(100deg,#f0c05a,#d4af5a);color:#1a1206;border:1px solid #f0d48a}
+.cta:hover{color:#1a1206;filter:brightness(1.1)}
+.hero{padding:54px 0 34px;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 380px at 50% -10%,rgba(212,175,90,.20),transparent 60%),
+  radial-gradient(700px 300px at 15% 110%,rgba(192,57,43,.16),transparent 60%),
+  radial-gradient(700px 300px at 85% 110%,rgba(139,107,217,.16),transparent 60%)}
+.hero h1{font-family:var(--serif);font-size:clamp(30px,5vw,46px);margin:0 0 8px;color:#fff;font-weight:600;letter-spacing:.02em;line-height:1.2}
+.tagline{font-family:var(--serif);font-style:italic;color:var(--gold2);letter-spacing:.04em}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+main{padding:36px 0 70px}
+h2{font-family:var(--serif);font-size:clamp(22px,3vw,30px);color:#fff;font-weight:600;margin:38px 0 8px}
+h2::after{content:"";display:block;width:54px;height:2px;margin-top:9px;background:linear-gradient(90deg,var(--gold),transparent)}
+h3{font-size:18px;color:var(--gold2);margin:26px 0 6px}
+p{margin:10px 0}
+ul,ol{margin:10px 0;padding-left:22px}
+li{margin:5px 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+.note{background:rgba(212,175,90,.07);border-left:3px solid var(--gold);padding:12px 16px;margin:18px 0;border-radius:0 8px 8px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel2);color:var(--gold2);font-weight:600}
+.facts th{width:34%;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card h3{margin:0 0 6px}
+.ans{margin:0}
+.ans strong{color:var(--gold2)}
+figure{margin:20px 0}
+figure img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+footer.bot{border-top:1px solid var(--line);padding:28px 0 46px;color:var(--muted);font-size:14px}
+footer.bot nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:10px}
+footer.bot a{color:var(--muted);text-decoration:none}
+footer.bot a:hover{color:var(--gold2)}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.btn2{display:inline-block;padding:10px 20px;border-radius:999px;border:1px solid var(--line);color:var(--gold2);text-decoration:none;font-weight:600}
+.btn2:hover{border-color:var(--gold);color:#fff}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 16px}
+  th,td{padding:6px 8px}
+  .facts th{width:42%}
+}

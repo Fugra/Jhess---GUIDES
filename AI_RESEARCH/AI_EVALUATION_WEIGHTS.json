@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "JHESS-AI-WEIGHTS-1",
+  "engine": "jhess-app.js",
+  "note": "Values below are the active evaluation and search parameters in the shipped engine. The side-to-move score is always from the AI's point of view. Terminal win/loss values override positional scores.",
+  "terminal": {
+    "win": 1000000,
+    "loss": -1000000,
+    "plyDiscountPerHalfMove": 1
+  },
+  "pieceValues": {
+    "realBody": {
+      "p": 1.2,
+      "n": 3.4,
+      "b": 3.5,
+      "r": 5.5,
+      "q": 15,
+      "k": 24
+    },
+    "livingSpirit": {
+      "p": 0.55,
+      "n": 1.5,
+      "b": 1.55,
+      "r": 2.5,
+      "q": 6.5,
+      "k": 10
+    },
+    "solidSpirit": {
+      "p": 0.65,
+      "n": 1.8,
+      "b": 1.85,
+      "r": 3,
+      "q": 8,
+      "k": 12
+    }
+  },
+  "positional": {
+    "spiritlessBodyMultiplier": 0.62,
+    "realAdvancePerStep": 0.022,
+    "solidSpiritPortalProximityPerStep": 0.085,
+    "hornCapabilityBonusPerBody": 0.28,
+    "hornCapabilityBonusMax": 2.4,
+    "noKingPenalty": -24,
+    "kingPortalDistanceWeight": 0.45,
+    "queenPortalDistanceWeight": 0.45,
+    "queenOnPortalBonus": 1.6,
+    "kingDeadCountdownPenaltyPerTurn": 0.8
+  },
+  "mobility": {
+    "totalActionsWeight": 0.09,
+    "totalActionsCap": 40,
+    "royalActionsWeight": 0.24,
+    "royalActionsCap": 10,
+    "captureActionsWeight": 0.12,
+    "captureActionsCap": 8,
+    "portalActionsWeight": 0.7,
+    "portalActionsCap": 2,
+    "spiritActionsWeight": 0.04,
+    "spiritActionsCap": 16,
+    "realActionsWeight": 0.04,
+    "realActionsCap": 16,
+    "enemyLowMobilityUrgencyWeight": 0.9,
+    "enemyLowMobilityThreshold": 6,
+    "ownLowMobilityPenaltyWeight": 2.5,
+    "ownLowMobilityThreshold": 3
+  },
+  "capturePriority": {
+    "captureBase": 30,
+    "queenTarget": 100,
+    "kingTarget": 75,
+    "solidSpiritBonus": 5,
+    "portalNonRoyal": 5,
+    "portalRoyal": 20
+  },
+  "planning": {
+    "stagnationThresholds": {
+      "stage1": 20,
+      "stage2": 40,
+      "stage3": 60,
+      "stage4": 80
+    },
+    "difficulty": {
+      "1": {
+        "k": 2,
+        "bias": 0.55,
+        "timeBonus": 0
+      },
+      "2": {
+        "k": 3,
+        "bias": 0.75,
+        "timeBonus": 40
+      },
+      "3": {
+        "k": 5,
+        "bias": 0.95,
+        "timeBonus": 80
+      },
+      "4": {
+        "k": 7,
+        "bias": 1.1,
+        "timeBonus": 140
+      },
+      "5": {
+        "k": 9,
+        "bias": 1.25,
+        "timeBonus": 220
+      },
+      "6": {
+        "k": 12,
+        "bias": 1.4,
+        "timeBonus": 320
+      }
+    }
+  },
+  "sacrificePlanner": {
+    "1": {
+      "maxCandidates": 7,
+      "maxReplies": 7,
+      "verifyDepth": 1,
+      "branch": 4,
+      "budgetMs": 8,
+      "maxSpecCost": 1.2,
+      "explore": 0.55
+    },
+    "2": {
+      "maxCandidates": 9,
+      "maxReplies": 11,
+      "verifyDepth": 2,
+      "branch": 5,
+      "budgetMs": 13,
+      "maxSpecCost": 2.0,
+      "explore": 0.75
+    },
+    "3": {
+      "maxCandidates": 11,
+      "maxReplies": 15,
+      "verifyDepth": 3,
+      "branch": 5,
+      "budgetMs": 18,
+      "maxSpecCost": 3.6,
+      "explore": 1.0
+    },
+    "4": {
+      "maxCandidates": 13,
+      "maxReplies": 19,
+      "verifyDepth": 4,
+      "branch": 6,
+      "budgetMs": 24,
+      "maxSpecCost": 5.8,
+      "explore": 1.2
+    },
+    "5": {
+      "maxCandidates": 16,
+      "maxReplies": 25,
+      "verifyDepth": 5,
+      "branch": 6,
+      "budgetMs": 32,
+      "maxSpecCost": 8.0,
+      "explore": 1.4
+    },
+    "6": {
+      "maxCandidates": 20,
+      "maxReplies": 32,
+      "verifyDepth": 6,
+      "branch": 7,
+      "budgetMs": 42,
+      "maxSpecCost": 11.0,
+      "explore": 1.6
+    }
+  },
+  "difficultySearch": {
+    "1": {
+      "name": "Easy",
+      "depth": 2,
+      "timeMs": 0
+    },
+    "2": {
+      "name": "Normal",
+      "depth": 3,
+      "timeMs": 150
+    },
+    "3": {
+      "name": "Hard",
+      "depth": 3,
+      "timeMs": 350
+    },
+    "4": {
+      "name": "Expert",
+      "depth": 4,
+      "timeMs": 700
+    },
+    "5": {
+      "name": "Master",
+      "depth": 5,
+      "timeMs": 1100
+    },
+    "6": {
+      "name": "FUGRA — TRANSCEND",
+      "depth": 6,
+      "timeMs": 3000
+    }
+  },
+  "tuningStatus": "Static hand-set weights in the shipped engine. No claim of self-play weight optimization is made in this run.",
+  "v2": {
+    "schema": "JHESS-V2-1",
+    "rulesBuild": "20261226-075553",
+    "neuralModel": "AI_MODEL.json",
+    "neuralArchitecture": "42 -> 16 ReLU -> 8 ReLU -> 1 tanh",
+    "neuralValidation": {
+      "games": 80,
+      "positions": 3000,
+      "holdoutGames": 5,
+      "validationPositions": 660,
+      "handValidationMse": 0.59591,
+      "handValidationSignAccuracy": 0.7864,
+      "neuralValidationMse": 0.454362,
+      "neuralValidationSignAccuracy": 0.8455,
+      "selectedNeuralWeight": 1,
+      "promoted": true
+    },
+    "productionHook": "Enabled only for difficulty 7 (FUGRA — TRANSCENDENT). Difficulty 6 and lower keep the V1 handcrafted evaluator unchanged.",
+    "neuralScale": 14,
+    "difficulty7": {
+      "name": "FUGRA — TRANSCENDENT",
+      "depth": 7,
+      "timeMs": 4500
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-29T02:05:10.359Z",
+  "engine": "offline PUCT MCTS using shipped legal move generator + neural value + neural priors",
+  "neuralWeightAtTrainTime": 1,
+  "portalVictory": {
+    "found": true,
+    "move": {
+      "kind": "real",
+      "r1": 0,
+      "c1": 6,
+      "r2": 1,
+      "c2": 6,
+      "capture": false
+    },
+    "sims": 80,
+    "nodes": 60
+  },
+  "opening": {
+    "legal": true,
+    "move": {
+      "kind": "real",
+      "r1": 4,
+      "c1": 1,
+      "r2": 3,
+      "c2": 2,
+      "capture": false
+    },
+    "sims": 120,
+    "nodes": 2981,
+    "elapsedMs": 88,
+    "simsPerSec": 1364
+  },
+  "note": "Offline experimental architecture benchmark. Production Grandmaster mode currently keeps alpha-beta because the local PUCT sample was too small to prove it is stronger."
+}

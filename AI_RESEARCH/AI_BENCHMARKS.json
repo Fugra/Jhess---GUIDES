@@ -1,0 +1,165 @@
+{
+  "generatedAt": "2026-12-29T01:44:33.092Z",
+  "mode": "controlled headless tournament",
+  "baseline": "_backups_ai_overhaul/jhess-app.js.before_20261228_203353",
+  "upgraded": "jhess-app.js",
+  "configuration": {
+    "games": 6,
+    "difficulty": 2,
+    "maxPlies": 60,
+    "equalComputationBudget": true,
+    "randomizedOpenings": true,
+    "colorsAlternated": true,
+    "seed": 20261228
+  },
+  "summary": {
+    "games": 6,
+    "upgradedWins": 0,
+    "baselineWins": 0,
+    "draws": 0,
+    "capped": 6,
+    "illegal": 0,
+    "upgradedWinRateExcludingDraws": 0,
+    "averagePlies": 60,
+    "averageMsPerGame": 12269
+  },
+  "games": [
+    {
+      "white": "upgraded",
+      "black": "baseline",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 13596,
+      "illegal": null
+    },
+    {
+      "white": "baseline",
+      "black": "upgraded",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 14146,
+      "illegal": null
+    },
+    {
+      "white": "upgraded",
+      "black": "baseline",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 11162,
+      "illegal": null
+    },
+    {
+      "white": "baseline",
+      "black": "upgraded",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 12267,
+      "illegal": null
+    },
+    {
+      "white": "upgraded",
+      "black": "baseline",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 10678,
+      "illegal": null
+    },
+    {
+      "white": "baseline",
+      "black": "upgraded",
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 60,
+      "elapsedMs": 11767,
+      "illegal": null
+    }
+  ],
+  "note": "Small local sample. Draws and capped games are not counted as wins for either side. This is not a large statistical tournament.",
+  "tacticalBenchmark": {
+    "generatedAt": "2026-12-29T01:45:27.107Z",
+    "note": "Real headless runs of the extracted shipped engine blocks. Values are single-run local measurements, not statistically stable benchmarks.",
+    "openingDifficulty4": {
+      "baseline": {
+        "ms": 234,
+        "move": {
+          "kind": "real",
+          "r1": 4,
+          "c1": 2,
+          "r2": 3,
+          "c2": 3,
+          "capture": false
+        },
+        "depth": 4,
+        "completedDepth": null,
+        "complete": false,
+        "nodes": 304,
+        "ttHits": 1,
+        "pvsReSearches": 0,
+        "lmrReductions": 0,
+        "aspirationRetries": 0
+      },
+      "upgraded": {
+        "ms": 339,
+        "move": {
+          "kind": "real",
+          "r1": 4,
+          "c1": 2,
+          "r2": 3,
+          "c2": 3,
+          "capture": false
+        },
+        "depth": 4,
+        "completedDepth": 4,
+        "complete": true,
+        "nodes": 810,
+        "ttHits": 1,
+        "pvsReSearches": 0,
+        "lmrReductions": 0,
+        "aspirationRetries": 0
+      }
+    },
+    "immediatePortalVictoryDifficulty1": {
+      "baseline": {
+        "ms": 0,
+        "move": {
+          "kind": "real",
+          "r1": 0,
+          "c1": 6,
+          "r2": 1,
+          "c2": 6,
+          "capture": false
+        },
+        "found": true
+      },
+      "upgraded": {
+        "ms": 0,
+        "move": {
+          "kind": "real",
+          "r1": 0,
+          "c1": 6,
+          "r2": 1,
+          "c2": 6,
+          "capture": false
+        },
+        "found": true
+      }
+    }
+  }
+}

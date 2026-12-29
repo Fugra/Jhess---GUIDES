@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-12-29T01:43:19.142Z",
+  "engine": "jhess-app.js",
+  "mode": "headless self-play validation",
+  "configuration": {
+    "difficulty": 1,
+    "maxPlies": 80,
+    "games": 8,
+    "randomOpenings": true,
+    "seed": 20261228
+  },
+  "stages": {
+    "stage1_validation_requested": 1000,
+    "stage1_executed": 8,
+    "stage2_optimization_requested": 10000,
+    "stage2_executed": 0,
+    "stage3_competitive_requested": 100000,
+    "stage3_executed": 0,
+    "note": "Only the validation subset was executed in this local run. Stage 2 and Stage 3 were not run; no results are claimed for them."
+  },
+  "summary": {
+    "games": 8,
+    "wins": {
+      "w": 0,
+      "b": 0
+    },
+    "draws": 0,
+    "capped": 8,
+    "illegal": 0,
+    "reasons": {
+      "ply_cap": 8
+    },
+    "avgPlies": 80,
+    "totalMs": 101867,
+    "maxMs": 14861,
+    "avgMs": 12733
+  },
+  "games": [
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 12865,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 11352,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 11709,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 12595,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 14169,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 11234,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 14861,
+      "illegal": null
+    },
+    {
+      "winner": null,
+      "draw": false,
+      "capped": true,
+      "reason": "ply_cap",
+      "plies": 80,
+      "elapsedMs": 13082,
+      "illegal": null
+    }
+  ]
+}

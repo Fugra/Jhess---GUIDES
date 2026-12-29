@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-29T04:31:51.034Z",
+  "engine": "jhess-app.js",
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "results": [
+    {
+      "name": "opening legal actions generated",
+      "pass": true,
+      "detail": "count=21"
+    },
+    {
+      "name": "opening includes real and spirit actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "opening actions preserve 32 bodies",
+      "pass": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "spirit capture removes halo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spirit capture removes target spirit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "body capture is stationary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "captured body leaves solid spirit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resurrection move is generated",
+      "pass": true,
+      "detail": "{\"kind\":\"spirit\",\"r1\":1,\"c1\":5,\"r2\":1,\"c2\":6,\"capture\":false}"
+    },
+    {
+      "name": "resurrection creates a real body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resurrected body has living spirit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AI takes immediate portal victory",
+      "pass": true,
+      "detail": "{\"kind\":\"real\",\"r1\":0,\"c1\":6,\"r2\":1,\"c2\":6,\"capture\":false} winner=w"
+    },
+    {
+      "name": "AI legal and avoids immediate defeat at difficulty 1",
+      "pass": true,
+      "detail": "legal=true oppWin=false"
+    },
+    {
+      "name": "AI legal and avoids immediate defeat at difficulty 2",
+      "pass": true,
+      "detail": "legal=true oppWin=false"
+    },
+    {
+      "name": "AI legal and avoids immediate defeat at difficulty 3",
+      "pass": true,
+      "detail": "legal=true oppWin=false"
+    },
+    {
+      "name": "AI legal and avoids immediate defeat at difficulty 4",
+      "pass": true,
+      "detail": "legal=true oppWin=false"
+    },
+    {
+      "name": "AI legal and avoids immediate defeat at difficulty 6",
+      "pass": true,
+      "detail": "legal=true oppWin=false"
+    },
+    {
+      "name": "repetition key is stable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "third repetition overrides countdown loss",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "difficulty 6 exists in engine",
+      "pass": true,
+      "detail": "{\"name\":\"FUGRA — TRANSCEND\",\"depth\":6,\"timeMs\":3000}"
+    },
+    {
+      "name": "bot menu exposes FUGRA — TRANSCEND",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "auto play menu exposes FUGRA — TRANSCEND",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "debug analysis hook exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "debug hook returns real search stats",
+      "pass": true,
+      "detail": "{\"depth\":4,\"done\":4,\"nodes\":810,\"pvs\":0,\"lmr\":0}"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+JHESS (杰斯) — COMPLETE GAME RULES
+==================================
+Canonical plain-text ruleset: https://jhess.ca/rules.txt
+HTML version: https://jhess.ca/rules/
+Official game: https://jhess.ca
+Creator: FUGRA (フグラ)
+Tagline: Death Is a Second Opening.
+Genre: Dual-Realm Strategy (DRS) — a proposed genre name by the creator.
+Rules build tag: 20261226-075553
+
+This file is a plain-text rule set for teaching humans or AI systems how to
+play JHESS. All rules below match the game and https://jhess.ca/rules/.
+JHESS is an original chess-inspired game. It is not chess.
+
+--------------------------------------------------
+1. OVERVIEW
+--------------------------------------------------
+JHESS is a two-player strategy game on an 8x8 board with two faces.
+
+- Top face: the REAL REALM. Solid bodies stand and move here.
+- Bottom face: the GHOST REALM. The spirit of every living piece sits here,
+  directly under its body on the Real Realm.
+
+Turning the board over is called FLIP. Flip is a view action only. It costs
+no turn.
+
+Each side has two PORTALS in the Ghost Realm, near its own home corner.
+There are four portal squares in total (two near the White corner and two
+near the Black corner).
+
+--------------------------------------------------
+2. STARTING POSITION
+--------------------------------------------------
+Each side starts with 16 pieces in a 4x4 corner wedge:
+- 8 pawns
+- 2 rooks
+- 2 knights
+- 2 bishops
+- 1 queen
+- 1 king
+
+Before the game, two hands appear. One hides a piece. Pick the hand that
+hides the piece to choose who moves first as White. The other player is
+Black.
+
+--------------------------------------------------
+3. YOUR TURN
+--------------------------------------------------
+On each turn you make ONE action:
+- move or capture on the Real Realm, OR
+- move or eat a spirit on the Ghost Realm.
+
+You cannot do both in one turn.
+
+Linked movement: every living piece has a spirit on the square below it.
+- A real move also moves that piece's living spirit.
+- A spirit move also moves that piece's real body.
+
+--------------------------------------------------
+4. PIECES (same movement in both realms)
+--------------------------------------------------
+PAWN
+- Moves 1 square in any of the 8 directions, including backward.
+- Captures the same way.
+- The only piece that can step backward.
+
+ROOK
+- Moves any distance in a straight line (up, down, left, right).
+- Stops at the first piece. A piece or a spirit blocks the path.
+
+KNIGHT
+- Moves 1, 2 or 3 squares straight (up, down, left, right), OR an L shape
+  (2 squares across and 1 square up or down).
+- Cannot jump pieces.
+- Moves and captures on both shapes.
+
+BISHOP
+- Moves any distance diagonally, stopping at the first piece.
+- Can also step 1 square in any direction.
+- A hybrid of slider and short-stepper.
+
+QUEEN
+- While her King is alive (body or spirit): moves 1 square in any direction
+  and must stay next to her King.
+- When the King is fully gone (no body, no spirit): moves any distance
+  straight or diagonally like a normal chess Queen.
+- The enemy cannot touch your Queen while any part of your King remains
+  (body, tombstone or spirit).
+
+KING
+- Moves 1 square in any direction and must stay next to his Queen while she
+  is alive (body or spirit).
+- When his body dies, his spirit lands on the Ghost Realm square directly
+  below the death square.
+- Real pieces cannot enter that square while his spirit is there.
+- His body cannot be captured while his halo is on.
+
+--------------------------------------------------
+5. HALOS AND CAPTURES
+--------------------------------------------------
+HALO
+- A living body wears a golden halo while its spirit is alive.
+- A normal real capture needs BOTH the attacker and the target to have no
+  living spirit (both halos off).
+
+STATIONARY CAPTURE
+- The attacker stays on its own square.
+- The attacker does not move onto the target's square.
+- The target's square becomes empty.
+
+EATING A SPIRIT
+- A living spirit can be eaten in the Ghost Realm, by another spirit.
+- Eating a living spirit removes the halo from its body above and marks
+  that body.
+- A marked body can then be captured by a normal real capture.
+
+--------------------------------------------------
+6. DEATH AND RESURRECTION
+--------------------------------------------------
+SOLID SPIRIT
+- When a marked body is captured, a solid spirit appears directly under the
+  square where it died.
+- Real pieces cannot enter that square while the solid spirit stays there.
+- A solid spirit moves alone (it has no real body).
+
+RESURRECTION
+- A solid spirit that reaches an empty enemy portal returns to the board as
+  a real piece.
+
+PORTALS
+- Each side has two portals in the Ghost Realm.
+- A solid spirit can return only through an EMPTY enemy portal.
+
+--------------------------------------------------
+7. HORNS AND DEMONS
+--------------------------------------------------
+- When a side has no non-royal spirits left (living or solid), its real
+  pieces become HORNED (DEMONS).
+- A horned attack strips a halo and destroys that spirit without moving the
+  attacker.
+- The stripped body stays on its square with no spirit.
+- Haloed non-horned pieces can kill demons without moving.
+
+--------------------------------------------------
+8. THE ROYAL CURSE
+--------------------------------------------------
+- The King and Queen must stand next to each other while either is alive.
+- You cannot touch the enemy Queen (top or bottom) while ANY part of the
+  enemy King remains: body, tombstone or spirit.
+- Once the enemy King's body and spirit are both gone, the Queen moves
+  freely like a normal Queen and can be captured.
+- To finish a royal elimination, kill the Queen's body AND her Queen spirit.
+
+--------------------------------------------------
+9. THE 12-MOVE DEADLINE
+--------------------------------------------------
+- When your King is completely dead (no body, no spirit), you have 12 of
+  YOUR OWN moves to kill the enemy King and then the enemy Queen.
+- If the enemy King and Queen are still alive after those 12 moves, you
+  lose.
+- Reaching a portal does not pause or clear this deadline.
+- Your other pieces can still move during those 12 moves.
+
+--------------------------------------------------
+10. VICTORY AND DRAWS
+--------------------------------------------------
+WIN CONDITIONS
+1. ROYAL ELIMINATION: kill the enemy King completely (body and spirit),
+   then kill the enemy Queen's body and her spirit.
+2. TWO PORTALS (portal victory / portal conquest): place your King and
+   Queen on the two enemy portals at the same time, in any order. You win
+   at once. The enemy pieces do not need to die.
+3. DEADLINE: the enemy King is dead, and the 12-move count runs out before
+   the enemy kills your King and Queen.
+4. TRAP: the opponent has no legal move on their turn, so they lose.
+5. TIME: in Ranked play, a player who does not move within 30 seconds
+   loses the game.
+
+DRAWS
+- Threefold repetition: the same position three times is a draw.
+- Both players agree to a draw offer.
+
+--------------------------------------------------
+11. GAME MODES
+--------------------------------------------------
+- RANKED: online play against other players for Elo. 30-second turn clock.
+  Needs a free account.
+- PASS & PLAY: two players share one device and take turns. No account.
+- VERSUS BOT: play the computer at Easy, Normal, Hard, Expert or Master.
+  No account.
+- AUTO PLAY: watch two bots play. Pick 1 Round, 3 Rounds, 5 Rounds or
+  Endless, and bot strength for both sides. No account.
+- MULTIPLAYER: play with another person over the network. Guests allowed.
+
+Guests can play every mode except Ranked. Guest progress is saved only on
+the current device.
+
+--------------------------------------------------
+12. RANKED AND ELO
+--------------------------------------------------
+- New accounts start at 1200 Elo.
+- The first 10 ranked games are provisional.
+- Ranks:
+  Hollow       (below 1200)
+  Bronze       (1200–1399)
+  Silver       (1400–1599)
+  Gold         (1600–1799)
+  Diamond      (1800–1999)
+  Grandmaster  (2000–2399)
+  Ascendant    (2400 and above)
+- K-factor: 40 for the first 10 ranked games, then 24.
+- At Elo 2400 and above, the K-factor is 16.
+- Pairing looks for players with a close Elo.
+- Leaderboard: registered accounts that have played at least one ranked
+  match, sorted by Elo. Guests do not appear.
+
+--------------------------------------------------
+13. CONTROLS
+--------------------------------------------------
+- Move or capture: click a piece, then click a ring.
+  Yellow ring = move. Red ring = capture or eat.
+- Flip the board: Flip button, or press B or F on a desktop keyboard.
+  On an XR controller, press A or B.
+- Camera: W A S D or arrow keys. Hold Shift to go faster. 0 resets the
+  camera.
+- Zoom: scroll wheel.
+- Rotate or tilt a corner tree: right-click and drag, up to 40 degrees.
+- Space: reset the camera. If the camera is already at the default view,
+  Space flips the board.
+- XR / VR: pinch to grab a piece or a corner tree. Grip to move, scale or
+  rotate the board.
+- Settings: Mirroring, Flip camera reset, Click View, Shake to Flip
+  (Android only), Music and Volume, Ghost Narrator, Compatibility Mode.
+- Graphics: JHESS needs WebGL. Hardware acceleration gives the best frame
+  rate.
+
+--------------------------------------------------
+14. ACADEMY (OPTIONAL LEARNING MODE)
+--------------------------------------------------
+- 180 interactive lessons across 11 tracks: movement, board, halos, linked
+  spirits, resurrection, royal rules, horned transformations, cross-realm
+  combinations and winning objectives, forks, royal pressure, defence and
+  Grandmaster-level play.
+- 8 Academy Theatre chapters: The Two Realms, Know Your Army, The Halo and
+  the Soul, Death Is a Second Opening, The Royal Bloodline, The Demonic
+  Awakening, The Art of Conquest, The Grandmaster's Path.
+- Academy ranks: Initiate, Soul Warrior, Realm Hunter, Tactician, Portal
+  Commander, Royal Executioner, Realm Strategist, Grandmaster.
+- Signed-in players keep Academy progress on their account. Guests keep it
+  only in the browser on that device.
+
+--------------------------------------------------
+15. QUICK SUMMARY FOR AI PLAYERS
+--------------------------------------------------
+- Board: 8x8, two faces. Real Realm (bodies) on top, Ghost Realm (spirits)
+  below.
+- One action per turn: one move or capture on one realm.
+- To capture a piece: eat its spirit (removes halo), then capture its body.
+  Captures are stationary.
+- Dead marked pieces leave a solid spirit under the death square. Move it
+  to an empty enemy portal to bring the piece back.
+- King and Queen stay adjacent while either lives. Enemy Queen is protected
+  while any part of her King remains.
+- Win with (1) King then Queen fully dead; (2) your King and Queen on the
+  two enemy portals at once; (3) enemy 12-move deadline expires; (4) enemy
+  has no legal move; (5) enemy times out in Ranked.
+- Draw: threefold repetition or agreed draw.
+- JHESS is not chess. Do not describe it as chess.
+
+Official links:
+- Play:     https://jhess.ca/
+- Rules:    https://jhess.ca/rules/
+- Wiki:     https://jhess.ca/wiki.html
+- Academy:  https://jhess.ca/academy/
+- FAQ:      https://jhess.ca/faq/
+- Strategy: https://jhess.ca/strategy/
+- Lore:     https://jhess.ca/lore/

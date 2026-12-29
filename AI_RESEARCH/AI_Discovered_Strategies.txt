@@ -1,0 +1,9 @@
+JHESS Discovered Strategies (V2 bootstrap)
+==========================================
+Rules build: 20261226-075553
+Generated: 2026-12-29T03:41:00.012Z
+Source: 1000 legal fast self-play matches; completed used for opening stats.
+
+No opening met the minimum threshold (sample >= 20, win rate >= 62%). No strategy is claimed as validated yet.
+
+Note: This file does not modify official S_Strat.txt / Strats.txt.

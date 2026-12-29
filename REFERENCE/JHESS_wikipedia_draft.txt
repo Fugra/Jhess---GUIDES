@@ -1,0 +1,64 @@
+{{Draft article}}
+{{Use mdy dates|date=December 2026}}
+{{Infobox game
+| title      = JHESS
+| subtitle   = 杰斯
+| image      = 
+| caption    = 
+| designer   = FUGRA (フグラ)
+| publisher  = 
+| date       = 
+| genre      = [[Abstract strategy game|Abstract strategy]], [[Chess variant|chess variant]]
+| players    = 2
+| ages       = 
+| skills     = Strategy, tactics
+| web        = {{URL|https://jhess.ca}}
+}}
+
+'''''JHESS''''' (Chinese: 杰斯; styled as 杰斯 · JHESS) is a two-player [[abstract strategy game]] played in a web browser. It is a [[chess variant]] played on two linked boards: the "Real Realm" on top and the "Ghost Realm" underneath. The game was made by FUGRA (フグラ).<ref name="official">{{cite web |title=JHESS — How to Play |url=https://jhess.ca/ |website=jhess.ca |access-date=December 28, 2026}}</ref>
+
+== Gameplay ==
+
+=== The two realms ===
+The top board is the Real Realm, where each piece has a solid body. The bottom board is the Ghost Realm, where each living piece has a spirit. A living spirit and its body are linked: moving one moves the other and uses the player's turn. Eating a spirit in the Ghost Realm removes the [[Halo (JHESS)|halo]] from the body above it. Normal captures in the Real Realm need both the attacker and the target to have no spirit.<ref name="official" />
+
+When a marked body is captured, a solid spirit appears directly under the square where it died. Real pieces cannot enter that square while the solid spirit stays there. A solid spirit that reaches an empty enemy portal returns to the board as a real piece.<ref name="official" />
+
+=== Pieces ===
+JHESS uses six piece types, each with the same moves in both realms:
+* ''Pawn'': moves and captures one square in any of eight directions, including backward.
+* ''Rook'': moves any distance in a straight line and stops at the first piece.
+* ''Knight'': moves one to three squares straight, or in an L shape, and cannot jump.
+* ''Bishop'': moves any distance diagonally, or one square in any direction.
+* ''Queen'': moves one square in any direction while her King is alive and must stay next to him. She moves like a normal queen once the King is fully gone.
+* ''King'': moves one square in any direction and must stay next to his Queen while she lives.
+
+=== Special rules ===
+* '''Halo:''' a living body wears a halo while its spirit lives. A normal attack cannot capture a haloed body.
+* '''Horns:''' when a side has no non-royal spirits left, its real pieces become horned. Horned pieces strip halos when they attack.
+* '''Royal pair:''' the Queen cannot be captured while any part of the enemy King (body, spirit, or tombstone) remains.
+* '''Twelve-move deadline:''' after a King is completely gone from both realms, that player has twelve of their own moves to kill the enemy King and Queen. If both are still alive after twelve moves, that player loses.
+* '''Stationary captures:''' the attacker stays on its own square; its previous square is not taken.
+* '''Threefold repetition:''' the same position three times is a draw.
+* '''Portal victory:''' a player wins by placing their King and Queen on the two enemy portals at the same time.
+
+=== Victory ===
+A player wins by killing the enemy King and then the enemy Queen, by holding both enemy portals with the King and Queen, by surviving the opponent's twelve-move deadline, or if the opponent has no legal move. In ranked games, a player who does not move within 30 seconds loses the game.<ref name="official" />
+
+== Modes and ranking ==
+JHESS has five modes: Ranked, Pass &amp; Play, Versus Bot, Auto Play, and Multiplayer. Ranked games use the [[Elo rating system]]. Accounts start at 1200 Elo and play their first ten ranked games provisionally. Elo ranks are Hollow, Bronze, Silver, Gold, Diamond, Grandmaster, and Ascendant. The leaderboard lists registered accounts that have completed at least one ranked game.<ref name="official" />
+
+== Academy ==
+The game includes an in-game tutorial called the Academy. It has 180 interactive lessons, split into eleven tracks, and eight cinematic "Academy Theatre" chapters. The lessons use the same rules as live matches. Signed-in players keep Academy progress on their account.<ref name="official" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://jhess.ca}}
+
+{{Draft categories|
+[[Category:Abstract strategy games]]
+[[Category:Chess variants]]
+[[Category:Browser games]]
+}}

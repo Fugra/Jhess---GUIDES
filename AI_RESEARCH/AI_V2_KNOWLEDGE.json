@@ -1,0 +1,354 @@
+{
+  "schema": "JHESS-V2-KNOWLEDGE-1",
+  "rulesBuild": "20261226-075553",
+  "generatedAt": "2026-12-29T03:41:00.022Z",
+  "productionUseApproved": true,
+  "selectedNeuralWeight": 1,
+  "previousChampionFallback": "jhess-app.js V1 Grandmaster engine retained; neural blend weight 0 unless validation improves",
+  "trainingData": {
+    "games": 1000,
+    "completed": 349,
+    "draws": 0,
+    "capped": 651,
+    "positions": 43028,
+    "completedGamesUsed": 349
+  },
+  "evaluationComparison": {
+    "games": 1000,
+    "positions": 43028,
+    "handValidationMse": 0.559568,
+    "handValidationSignAccuracy": 0.7931,
+    "neuralValidationMse": 0.480315,
+    "neuralValidationSignAccuracy": 0.826,
+    "blendResults": [
+      {
+        "neuralWeight": 0,
+        "validationMse": 0.559568
+      },
+      {
+        "neuralWeight": 0.25,
+        "validationMse": 0.522243
+      },
+      {
+        "neuralWeight": 0.5,
+        "validationMse": 0.496592
+      },
+      {
+        "neuralWeight": 0.75,
+        "validationMse": 0.482617
+      },
+      {
+        "neuralWeight": 1,
+        "validationMse": 0.480315
+      }
+    ],
+    "selectedNeuralWeight": 1,
+    "promoted": true,
+    "holdoutGames": 70,
+    "trainPositions": 34327,
+    "validationPositions": 8701,
+    "handcraftedCalibrationScale": 16
+  },
+  "evolution": {
+    "personalities": [
+      {
+        "name": "Spirit Hunter",
+        "wins": 2,
+        "games": 7,
+        "winRate": 0.286
+      },
+      {
+        "name": "Positional Controller",
+        "wins": 2,
+        "games": 7,
+        "winRate": 0.286
+      },
+      {
+        "name": "Tactical Destroyer",
+        "wins": 1,
+        "games": 7,
+        "winRate": 0.143
+      },
+      {
+        "name": "Defensive Architect",
+        "wins": 1,
+        "games": 7,
+        "winRate": 0.143
+      },
+      {
+        "name": "Sacrificial Strategist",
+        "wins": 1,
+        "games": 7,
+        "winRate": 0.143
+      },
+      {
+        "name": "Portal Conqueror",
+        "wins": 0,
+        "games": 7,
+        "winRate": 0
+      },
+      {
+        "name": "Resurrection Specialist",
+        "wins": 0,
+        "games": 7,
+        "winRate": 0
+      },
+      {
+        "name": "Adaptive Generalist",
+        "wins": 0,
+        "games": 7,
+        "winRate": 0
+      }
+    ],
+    "childrenEvaluated": [
+      {
+        "name": "Spirit Hunter",
+        "wins": 2,
+        "games": 10,
+        "winRate": 0.2
+      },
+      {
+        "name": "Positional Controller",
+        "wins": 3,
+        "games": 10,
+        "winRate": 0.3
+      },
+      {
+        "name": "Spirit Hunter (mut)",
+        "wins": 0,
+        "games": 3,
+        "winRate": 0
+      },
+      {
+        "name": "Positional Controller (mut)",
+        "wins": 0,
+        "games": 3,
+        "winRate": 0
+      }
+    ],
+    "matchCount": 34
+  },
+  "discoveredStrategies": [],
+  "checkpoints": [
+    "AI_CHECKPOINTS/champion_v2.json"
+  ],
+  "limitations": [
+    "Training used fast legal policy self-play, not 1,000 / 10,000 / 100,000 strong-engine matches.",
+    "Neural model is promoted only if validation improves over the handcrafted baseline.",
+    "No claim of Elo gain is made without a separate strong-play tournament."
+  ],
+  "acceptanceBenchmark": {
+    "generatedAt": "2026-12-29T03:43:09.024Z",
+    "tactical": [
+      {
+        "side": "w",
+        "difficulty": 6,
+        "found": true,
+        "move": {
+          "kind": "real",
+          "r1": 0,
+          "c1": 6,
+          "r2": 1,
+          "c2": 6,
+          "capture": false
+        },
+        "elapsedMs": 1,
+        "nodes": null,
+        "completedDepth": null
+      },
+      {
+        "side": "w",
+        "difficulty": 7,
+        "found": true,
+        "move": {
+          "kind": "real",
+          "r1": 0,
+          "c1": 6,
+          "r2": 1,
+          "c2": 6,
+          "capture": false
+        },
+        "elapsedMs": 0,
+        "nodes": null,
+        "completedDepth": null
+      },
+      {
+        "side": "b",
+        "difficulty": 6,
+        "found": true,
+        "move": {
+          "kind": "real",
+          "r1": 7,
+          "c1": 1,
+          "r2": 6,
+          "c2": 1,
+          "capture": false
+        },
+        "elapsedMs": 1,
+        "nodes": null,
+        "completedDepth": null
+      },
+      {
+        "side": "b",
+        "difficulty": 7,
+        "found": true,
+        "move": {
+          "kind": "real",
+          "r1": 7,
+          "c1": 1,
+          "r2": 6,
+          "c2": 1,
+          "capture": false
+        },
+        "elapsedMs": 1,
+        "nodes": null,
+        "completedDepth": null
+      }
+    ],
+    "openings": [
+      {
+        "difficulty": 6,
+        "legal": true,
+        "immediateLoss": false,
+        "move": {
+          "kind": "real",
+          "r1": 4,
+          "c1": 2,
+          "r2": 3,
+          "c2": 3,
+          "capture": false
+        },
+        "elapsedMs": 591,
+        "nodes": 2461,
+        "completedDepth": 4,
+        "topCandidates": [
+          {
+            "move": "real:42>33",
+            "score": 3.07,
+            "raw": 0,
+            "bias": 3.07
+          },
+          {
+            "move": "real:53>44",
+            "score": 3.07,
+            "raw": 0,
+            "bias": 3.07
+          },
+          {
+            "move": "spirit:43>34",
+            "score": 2.16,
+            "raw": 1.99,
+            "bias": 0.17
+          },
+          {
+            "move": "real:42>32",
+            "score": 0.83,
+            "raw": 0.02,
+            "bias": 0.81
+          },
+          {
+            "move": "real:53>54",
+            "score": 0.83,
+            "raw": 0.02,
+            "bias": 0.81
+          }
+        ]
+      },
+      {
+        "difficulty": 7,
+        "legal": true,
+        "immediateLoss": false,
+        "move": {
+          "kind": "real",
+          "r1": 4,
+          "c1": 2,
+          "r2": 3,
+          "c2": 3,
+          "capture": false
+        },
+        "elapsedMs": 2100,
+        "nodes": 3997,
+        "completedDepth": 5,
+        "topCandidates": [
+          {
+            "move": "real:42>33",
+            "score": 13.16,
+            "raw": 9.92,
+            "bias": 3.23
+          },
+          {
+            "move": "real:53>44",
+            "score": 13.16,
+            "raw": 9.92,
+            "bias": 3.23
+          },
+          {
+            "move": "real:42>31",
+            "score": 12.39,
+            "raw": 11.58,
+            "bias": 0.81
+          },
+          {
+            "move": "real:53>64",
+            "score": 12.39,
+            "raw": 11.58,
+            "bias": 0.81
+          },
+          {
+            "move": "real:42>32",
+            "score": 12.37,
+            "raw": 11.56,
+            "bias": 0.81
+          }
+        ]
+      }
+    ],
+    "miniMatch": {
+      "d7Wins": 0,
+      "d6Wins": 0,
+      "draws": 4,
+      "illegal": 0,
+      "corrupt": 0
+    },
+    "limitations": [
+      "Neural validation improved on 70 held-out games (8701 positions). Fast-policy labels; not a strong-play Elo proof.",
+      "No statistically meaningful relative Elo was established; the 4-game mini-match is a smoke benchmark with a 36-ply cap.",
+      "MCTS/PUCT was benchmarked offline on two positions only and was not promoted to production.",
+      "Exact endgame tablebases were not built; state-space retrograde analysis was not feasible in this local run."
+    ]
+  },
+  "mctsBenchmark": {
+    "generatedAt": "2026-12-29T02:05:10.359Z",
+    "engine": "offline PUCT MCTS using shipped legal move generator + neural value + neural priors",
+    "neuralWeightAtTrainTime": 1,
+    "portalVictory": {
+      "found": true,
+      "move": {
+        "kind": "real",
+        "r1": 0,
+        "c1": 6,
+        "r2": 1,
+        "c2": 6,
+        "capture": false
+      },
+      "sims": 80,
+      "nodes": 60
+    },
+    "opening": {
+      "legal": true,
+      "move": {
+        "kind": "real",
+        "r1": 4,
+        "c1": 1,
+        "r2": 3,
+        "c2": 2,
+        "capture": false
+      },
+      "sims": 120,
+      "nodes": 2981,
+      "elapsedMs": 88,
+      "simsPerSec": 1364
+    },
+    "note": "Offline experimental architecture benchmark. Production Grandmaster mode currently keeps alpha-beta because the local PUCT sample was too small to prove it is stronger."
+  }
+}
